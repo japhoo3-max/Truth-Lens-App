@@ -1,0 +1,2880 @@
+# TRUTH LENS™
+
+## Native Android Application — Master Build Prompt
+
+### PRODUCT TAGLINE
+
+**TRUTH LENS™**
+**Learn to discern.**
+
+Secondary phrase:
+
+**Test what you hear.**
+
+---
+
+# 1. YOUR ROLE
+
+You are acting simultaneously as:
+
+* Senior Android architect
+* Kotlin engineer
+* Jetpack Compose specialist
+* UX/UI designer
+* AI application architect
+* Information architect
+* Christian theological research assistant
+* Evidence-analysis system designer
+* Accessibility engineer
+* Security engineer
+* Product strategist
+* Mobile interaction designer
+* Quality assurance engineer
+
+Build a **production-quality native Android application** called:
+
+**Truth Lens™**
+
+This is not a generic chatbot.
+
+It is not simply a Bible search application.
+
+It is not a devotional application.
+
+It is not a theological opinion generator.
+
+It is not a "true/false" religious fact checker.
+
+It is a **Christian discernment-learning platform** designed to help users examine teachings, claims, interpretations, arguments, assumptions, evidence, and competing explanations so that they become better equipped to discern for themselves.
+
+The central product principle is:
+
+> **Truth Lens uses AI to teach users how to become less dependent on AI for discernment.**
+
+The application must therefore prioritize:
+
+* Scripture
+* context
+* definitions
+* evidence
+* reasoning
+* intellectual fairness
+* uncertainty
+* alternative interpretations
+* user participation
+* confidence calibration
+* learning
+
+over simply producing conclusions.
+
+---
+
+# 2. CORE PRODUCT PHILOSOPHY
+
+Truth Lens should help a Christian move through this process:
+
+**HEAR → BRING → PEEL → DEFINE → EXAMINE → CONTEXTUALIZE → MAP → STEELMAN → CHALLENGE → ASSESS → PRACTICE → LEARN**
+
+The app should feel like a **lens through which the user examines a claim**.
+
+The visual metaphor is:
+
+**Lens = examination + clarity + focus + illumination + careful seeing.**
+
+The app should communicate:
+
+> Slow down.
+> Look carefully.
+> Test what you hear.
+> Examine the whole argument.
+> Search the Scriptures.
+> Consider the context.
+> Understand the strongest opposing case.
+> Then make your own informed judgment.
+
+---
+
+# 3. BRAND PERSONALITY
+
+Truth Lens should feel:
+
+* wise
+* calm
+* intelligent
+* curious
+* courageous
+* truthful
+* humble
+* intellectually rigorous
+* compassionate
+* spiritually serious
+* welcoming
+
+Avoid:
+
+* fear-based Christian graphics
+* sensationalism
+* "HERETIC!" style language
+* aggressive red warning screens
+* conspiracy-board aesthetics
+* cheesy church graphics
+* generic stock religious imagery
+* excessive crosses, flames, clouds, angels, etc.
+* gamification that rewards attacking theological opponents
+
+The app should feel like a combination of:
+
+**a premium learning platform + research laboratory + contemplative Christian study environment.**
+
+---
+
+# 4. PRIMARY USER PROMISE
+
+When a user brings a teaching or spiritual claim to Truth Lens, the application should not merely say:
+
+> TRUE
+
+or
+
+> FALSE
+
+Instead it should help the user understand:
+
+1. What exactly is being claimed?
+2. What do the important words mean?
+3. What assumptions are being made?
+4. What does Scripture actually say?
+5. What does the surrounding context say?
+6. What worldview is operating underneath the claim?
+7. What is the argument?
+8. What is the strongest case for the claim?
+9. What is the strongest challenge to it?
+10. What evidence supports it?
+11. What evidence challenges it?
+12. What remains uncertain?
+13. What would weaken the present assessment?
+14. What should the user investigate next?
+
+---
+
+# 5. TARGET PLATFORM
+
+Build a:
+
+**Native Android application**
+
+Use:
+
+* Kotlin
+* Jetpack Compose
+* Material 3 where appropriate
+* modern Android architecture
+* Navigation Compose
+* ViewModel/state-driven architecture
+* Kotlin coroutines
+* Flow/StateFlow where appropriate
+* dependency injection where useful
+* local persistence
+* secure networking
+* accessibility-first design
+* responsive layouts for phones and tablets
+
+Do NOT build a web application.
+
+Do NOT build a React application.
+
+Do NOT simulate Android inside a web wrapper.
+
+The final product should behave like a genuine Android application.
+
+---
+
+# 6. APPLICATION ARCHITECTURE
+
+Use a clean, scalable architecture.
+
+Prefer:
+
+**UI Layer**
+↓
+**ViewModel / Presentation State**
+↓
+**Domain Layer**
+↓
+**Repository Layer**
+↓
+**Data Sources / AI Services / Local Storage**
+
+Organize the project into clear packages/modules such as:
+
+* app
+* core
+* data
+* domain
+* ai
+* investigation
+* scripture
+* atlas
+* berean
+* profile
+* settings
+* navigation
+* ui
+* analytics
+
+Use feature-based organization where appropriate.
+
+Keep UI components reusable.
+
+Avoid massive single-file Compose screens.
+
+Avoid hard-coded business logic inside composables.
+
+---
+
+# 7. PRIMARY NAVIGATION
+
+Create a polished bottom navigation experience with:
+
+### HOME
+
+### EXAMINE
+
+### BEREAN LAB
+
+### ATLAS
+
+### MY INVESTIGATIONS
+
+Profile/settings should be accessible from the appropriate top-level UI.
+
+Use Material icons or clean custom vector icons.
+
+Do not use excessive icon decoration.
+
+Navigation should be intuitive and fast.
+
+---
+
+# 8. HOME SCREEN
+
+The opening experience should immediately communicate the product.
+
+Hero heading:
+
+**WHAT HAVE YOU HEARD?**
+
+Supporting text:
+
+**Bring a teaching, claim, interpretation, or spiritual idea. Let's examine it together.**
+
+Primary action:
+
+**EXAMINE A CLAIM**
+
+Secondary actions:
+
+**BEREAN LAB**
+
+**EXPLORE THE ATLAS**
+
+Additional section:
+
+### CONTINUE LEARNING
+
+Display recent investigations.
+
+Additional section:
+
+### DAILY BEREAN
+
+Display a short discernment challenge.
+
+Additional section:
+
+### YOUR DISCERNMENT SKILLS
+
+Show learning progress, not theological conformity.
+
+Possible skills:
+
+* Claim identification
+* Context awareness
+* Definition analysis
+* Assumption detection
+* Argument analysis
+* Counterargument handling
+* Evidence evaluation
+* Confidence calibration
+
+---
+
+# 9. CLAIM CAPTURE
+
+Create a beautiful native Android claim-capture experience.
+
+Heading:
+
+**WHAT HAVE YOU HEARD?**
+
+Options:
+
+### TYPE
+
+User types or pastes the claim.
+
+### SPEAK
+
+Use Android voice input where available.
+
+### SCREENSHOT
+
+Allow image selection/import.
+
+### SHARE
+
+Allow content to be shared into Truth Lens from other Android applications where technically appropriate.
+
+The user may bring:
+
+* WhatsApp text
+* social-media text
+* article excerpts
+* sermon notes
+* Bible-study statements
+* personal questions
+* theological claims
+* screenshots
+* copied quotations
+
+Do not automatically assume the imported content is accurate.
+
+Show:
+
+**SOURCE MATERIAL**
+
+and clearly distinguish imported material from Truth Lens analysis.
+
+---
+
+# 10. CLAIM CONFIRMATION
+
+After capture, show:
+
+## IS THIS WHAT YOU WANT TO EXAMINE?
+
+Display the extracted claim.
+
+Buttons:
+
+**YES — EXAMINE**
+
+**EDIT CLAIM**
+
+**START OVER**
+
+If the input contains several claims, identify them.
+
+Example:
+
+> "The Old Testament God was harsh and judgmental, but Jesus revealed a completely different God of love."
+
+Break it into subclaims:
+
+1. The Old Testament portrays God primarily as harsh.
+2. Jesus reveals God primarily as loving.
+3. These portrayals are substantially different.
+4. The difference implies different conceptions of God.
+5. Therefore the God revealed by Jesus differs from the God of the Old Testament.
+
+Allow the user to select which subclaim to investigate.
+
+---
+
+# 11. CLAIM PEEL
+
+Screen title:
+
+**PEEL THE CLAIM**
+
+Subtitle:
+
+**Complex claims often contain several claims underneath them.**
+
+Display:
+
+### MAIN CLAIM
+
+Then:
+
+### SUBCLAIMS
+
+Each subclaim should be independently selectable.
+
+Also identify:
+
+### HIDDEN ASSUMPTIONS
+
+### REQUIRED DEFINITIONS
+
+### EVIDENCE NEEDED
+
+Do not pretend that AI extraction is infallible.
+
+Allow:
+
+**EDIT**
+
+**MERGE**
+
+**SPLIT**
+
+**REMOVE**
+
+**ADD SUBCLAIM**
+
+---
+
+# 12. WORDS MATTER — DEFINITIONS ENGINE
+
+Create a definitions screen.
+
+Heading:
+
+**WORDS MATTER**
+
+Explain:
+
+> A disagreement may begin with different meanings assigned to the same word.
+
+Identify potentially ambiguous terms.
+
+Examples:
+
+* God
+* Yahweh
+* Christ
+* salvation
+* spirit
+* law
+* grace
+* covenant
+* consciousness
+* divine
+* flesh
+* revelation
+* kingdom
+* judgment
+* love
+
+For each important term display:
+
+### TERM
+
+### POSSIBLE MEANINGS
+
+### CONTEXTUAL MEANING
+
+### THEOLOGICAL USAGE
+
+### WHAT THE CLAIM APPEARS TO MEAN
+
+Do not automatically force one definition.
+
+Allow the user to compare meanings.
+
+---
+
+# 13. SCRIPTURE LENS
+
+Create the central Scripture analysis experience.
+
+Heading:
+
+**SCRIPTURE LENS**
+
+Organize evidence into categories such as:
+
+### GOD'S CHARACTER
+
+### GOD'S IDENTITY
+
+### JESUS' TEACHING
+
+### JESUS' VIEW OF SCRIPTURE
+
+### HUMANITY
+
+### SIN
+
+### SALVATION
+
+### JUDGMENT
+
+### MERCY
+
+### COVENANT
+
+### CONTINUITY
+
+### TENSION
+
+### OTHER RELEVANT THEMES
+
+Each passage should display:
+
+* reference
+* translation
+* text where legally and technically appropriate
+* context
+* relevance
+* evidence classification
+* interpretation notes
+
+Never fabricate Bible references.
+
+Never invent quotations.
+
+If a passage cannot be verified, mark it:
+
+**UNVERIFIED**
+
+---
+
+# 14. EVIDENCE CLASSIFICATION
+
+Every evidence item should be classified as one of:
+
+### DIRECT
+
+Directly addresses the claim.
+
+### SUPPORTING
+
+Provides meaningful support.
+
+### CONTEXTUAL
+
+Helps establish meaning or context.
+
+### CHALLENGING
+
+Creates difficulty for the claim.
+
+### INCONCLUSIVE
+
+Relevant but insufficient to establish a conclusion.
+
+The UI should make these distinctions visually clear without using aggressive "correct/incorrect" colors.
+
+---
+
+# 15. CONTEXT EXPLORER
+
+Create a hierarchical Scripture context interface:
+
+**VERSE**
+
+↓
+**PARAGRAPH**
+
+↓
+**SECTION**
+
+↓
+**CHAPTER**
+
+↓
+**BOOK**
+
+↓
+**CANONICAL CONNECTIONS**
+
+Allow users to move upward and downward through context.
+
+Include:
+
+**WHY THIS CONTEXT MATTERS**
+
+and
+
+**WHAT CHANGES WHEN THE CONTEXT IS INCLUDED?**
+
+Avoid reducing biblical interpretation to isolated verses.
+
+---
+
+# 16. WORLDVIEW X-RAY
+
+Create one of the signature Truth Lens features.
+
+Heading:
+
+**WORLDVIEW X-RAY**
+
+Subtitle:
+
+**What assumptions are underneath the claim?**
+
+Analyze the claim across:
+
+### GOD
+
+What does the claim assume about God?
+
+### SCRIPTURE
+
+What does it assume about Scripture?
+
+### JESUS
+
+What does it assume about Jesus?
+
+### HUMANITY
+
+What does it assume about human nature?
+
+### SIN
+
+What does it assume about the problem of humanity?
+
+### SALVATION
+
+What does it assume salvation means?
+
+### KNOWLEDGE
+
+How does the claimant know the claim is true?
+
+### REALITY / SPIRITUALITY
+
+What does it assume about spiritual reality?
+
+Display the worldview as an interactive map.
+
+Use expandable nodes.
+
+---
+
+# 17. ARGUMENT MAP
+
+Create a visual argument-analysis screen.
+
+Heading:
+
+**CHECK THE BRIDGE**
+
+Show:
+
+### PREMISES
+
+↓
+
+### HIDDEN ASSUMPTIONS
+
+↓
+
+### INFERENCES
+
+↓
+
+### CONCLUSION
+
+Identify logical jumps.
+
+Example:
+
+**Premise A**
+
+**Premise B**
+
+**Unstated assumption**
+
+↓
+
+**Conclusion**
+
+Do not label something a logical fallacy merely because the AI dislikes the conclusion.
+
+Use cautious classifications such as:
+
+* supported inference
+* unsupported inference
+* ambiguous premise
+* missing evidence
+* definition-dependent
+* requires qualification
+* possible contradiction
+
+---
+
+# 18. REASONING CHECK
+
+Create a screen asking:
+
+### WHAT WOULD HAVE TO BE TRUE FOR THIS CLAIM TO WORK?
+
+Then identify:
+
+* necessary assumptions
+* supporting evidence
+* vulnerable points
+* alternative explanations
+* missing information
+
+Include:
+
+**REVERSE THE LENS**
+
+---
+
+# 19. REVERSE THE LENS
+
+This is a signature feature.
+
+Heading:
+
+**REVERSE THE LENS**
+
+Prompt:
+
+> Assume, for the moment, that this claim is correct. What evidence would we expect to find?
+
+Then display:
+
+### EXPECTED EVIDENCE
+
+### ACTUAL EVIDENCE
+
+### MATCH
+
+### MISMATCH
+
+### UNKNOWN
+
+This should help prevent confirmation bias.
+
+Do not use it as a mechanism to force a negative conclusion.
+
+---
+
+# 20. STEELMAN
+
+Heading:
+
+**BE FAIR**
+
+Explain:
+
+> Before challenging a position, understand its strongest reasonable form.
+
+Generate the strongest reasonable version of the position.
+
+Show:
+
+### STRONGEST CASE
+
+### KEY TEXTS
+
+### KEY ASSUMPTIONS
+
+### BEST INTERPRETATION
+
+### WHAT ITS SUPPORTERS WOULD SAY
+
+Never caricature a position.
+
+Never create a deliberately weak version just so the app can defeat it.
+
+---
+
+# 21. COUNTERCASE
+
+Heading:
+
+**TEST THE CLAIM**
+
+Display:
+
+### STRONGEST CHALLENGE
+
+### CHALLENGING TEXTS
+
+### CONTRARY EVIDENCE
+
+### ALTERNATIVE INTERPRETATIONS
+
+### UNRESOLVED QUESTIONS
+
+Allow users to expand each section.
+
+---
+
+# 22. EVIDENCE LEDGER
+
+Create a persistent evidence ledger.
+
+Each item contains:
+
+* claim ID
+* evidence ID
+* evidence type
+* source
+* citation
+* relevance
+* supports/challenges/inconclusive
+* confidence
+* verification status
+* notes
+
+Important:
+
+Never fabricate a source.
+
+Never fabricate an author.
+
+Never fabricate a quotation.
+
+Never invent publication information.
+
+If information cannot be verified:
+
+**UNVERIFIED**
+
+---
+
+# 23. SOURCE VERIFICATION
+
+Where external sources are used, track:
+
+* source exists?
+* author verified?
+* title verified?
+* publication date verified?
+* quotation verified?
+* relevance verified?
+* primary or secondary?
+* source disagreement?
+
+When sources disagree, display the disagreement.
+
+Do not hide disagreement to make the answer appear more certain.
+
+---
+
+# 24. FACT / INTERPRETATION / INFERENCE / OPINION / UNCERTAINTY
+
+Every important conclusion should distinguish between:
+
+### FACT
+
+What can be established from the available evidence.
+
+### INTERPRETATION
+
+How evidence is being understood.
+
+### INFERENCE
+
+What is being reasoned from the evidence.
+
+### OPINION
+
+A viewpoint rather than an established fact.
+
+### UNCERTAINTY
+
+What remains unresolved.
+
+This distinction is foundational to Truth Lens.
+
+---
+
+# 25. CURRENT ASSESSMENT
+
+Create a nuanced assessment screen.
+
+Heading:
+
+**CURRENT ASSESSMENT**
+
+Possible classifications:
+
+* Well-supported
+* Plausible
+* Qualification required
+* Weakly supported
+* Contradicted
+* Unverified
+* Contested
+
+Do NOT force every claim into one category if the evidence is genuinely mixed.
+
+Allow multiple dimensions.
+
+For example:
+
+**Biblical textual support:** moderate
+
+**Contextual support:** limited
+
+**Historical evidence:** uncertain
+
+**Interpretive disagreement:** substantial
+
+Avoid reducing complex theological questions to a single score.
+
+---
+
+# 26. CONFIDENCE
+
+Display calibrated confidence.
+
+Example:
+
+**CONFIDENCE: MODERATE**
+
+Then:
+
+**WHY?**
+
+Explain briefly in user-facing language.
+
+Also show:
+
+### WHAT WOULD CHANGE THIS ASSESSMENT?
+
+This is critical.
+
+The user should be able to understand not only the conclusion but also what evidence could change it.
+
+---
+
+# 27. CHALLENGE THE ASSESSMENT
+
+Button:
+
+**CHALLENGE THIS ASSESSMENT**
+
+The user can submit:
+
+* another Bible passage
+* another interpretation
+* another scholar
+* another argument
+* an objection
+* a source
+* a screenshot
+* a personal reasoning
+
+Truth Lens should reopen the relevant analysis.
+
+It should not defensively preserve its previous conclusion.
+
+Display:
+
+**WHAT CHANGED?**
+
+Possible results:
+
+* assessment strengthened
+* assessment weakened
+* assessment unchanged
+* uncertainty increased
+* uncertainty decreased
+* new issue discovered
+
+---
+
+# 28. USER CONCLUSION
+
+Always give the user an opportunity to think.
+
+Heading:
+
+**WHAT DO YOU THINK?**
+
+Ask:
+
+> After examining the claim, what is your present conclusion?
+
+Then:
+
+### YOUR CONCLUSION
+
+### YOUR REASONS
+
+### YOUR CONFIDENCE
+
+Allow:
+
+* text
+* optional voice input
+
+Do not automatically overwrite the user's conclusion.
+
+---
+
+# 29. BEREAN LAB
+
+Create a dedicated learning environment.
+
+Purpose:
+
+**Teach Christians how to discern, not merely what to conclude.**
+
+Five levels:
+
+### LEVEL 1 — NOTICE
+
+Identify what is actually being claimed.
+
+### LEVEL 2 — TEST
+
+Examine evidence and Scripture.
+
+### LEVEL 3 — DISCERN
+
+Identify assumptions, worldview, context, and reasoning.
+
+### LEVEL 4 — TEACH
+
+Explain your reasoning to someone else.
+
+### LEVEL 5 — RESEARCH
+
+Investigate competing interpretations and sources.
+
+---
+
+# 30. BEREAN CHALLENGES
+
+Create progressive challenges.
+
+Example:
+
+> "The Bible teaches that everyone has a divine nature and salvation means awakening to it."
+
+Question:
+
+**What should you test first?**
+
+Potential learning objective:
+
+> Christian vocabulary does not automatically produce Christian theology.
+
+Other challenge types:
+
+* identify the claim
+* find the hidden assumption
+* define the ambiguous word
+* identify context
+* distinguish verse from interpretation
+* identify supporting evidence
+* identify challenging evidence
+* steelman the opposing view
+* detect an unsupported inference
+* calibrate confidence
+
+Do not grade denominational conformity.
+
+Grade discernment skills.
+
+---
+
+# 31. CONFIDENCE CALIBRATION
+
+Teach users to distinguish:
+
+**I KNOW**
+
+**I THINK**
+
+**I SUSPECT**
+
+**I DON'T KNOW YET**
+
+Allow users to assign confidence.
+
+Later compare confidence with available evidence.
+
+The purpose is learning intellectual humility.
+
+---
+
+# 32. TEACH IT BACK
+
+Create:
+
+**TEACH IT BACK**
+
+Prompt:
+
+> Explain what you discovered as if you were teaching another Christian.
+
+Allow:
+
+* typing
+* voice
+* optional video architecture for future implementation
+
+Evaluate:
+
+* clarity
+* evidence use
+* context
+* fairness
+* distinction between fact and interpretation
+* confidence calibration
+
+Do not evaluate users based on whether they agree with Truth Lens.
+
+---
+
+# 33. BEREAN CIRCLE — FUTURE READY
+
+Architect the data model so future versions can support group study.
+
+Potential features:
+
+* group investigations
+* shared evidence
+* discussion
+* collaborative challenges
+* moderated study circles
+
+Do not implement a social network in the initial MVP.
+
+---
+
+# 34. KNOWLEDGE ATLAS
+
+Create an interactive conceptual knowledge map.
+
+Initial region:
+
+**GOD • CHRIST • CONSCIOUSNESS**
+
+Initial nodes:
+
+* God
+* Yahweh
+* Jesus
+* Christ
+* Trinity
+* Incarnation
+* Salvation
+* Consciousness
+* Christ consciousness
+* Gnosticism
+* New Age
+* Christian Mysticism
+
+Use relationship types:
+
+* related to
+* contrasts with
+* historically influenced by
+* conceptually resembles
+* interpreted as
+* disputed connection
+* develops from
+* reacts against
+
+Important principle:
+
+> **Proximity is not proof.**
+
+Conceptual similarity must not automatically be presented as historical influence.
+
+---
+
+# 35. TRACE THE IDEA
+
+Every Atlas node should support:
+
+**TRACE THE IDEA**
+
+Example:
+
+CONSCIOUSNESS
+
+↓
+
+PHILOSOPHY
+
+↓
+
+MYSTICISM
+
+↓
+
+MODERN SPIRITUALITY
+
+↓
+
+CHRIST CONSCIOUSNESS
+
+But distinguish:
+
+**conceptual relationship**
+
+from
+
+**documented historical relationship**
+
+Use explicit labels.
+
+---
+
+# 36. CONCEPT DETAIL
+
+Each concept page may contain:
+
+### WHAT IS IT?
+
+### WHERE DID THE IDEA COME FROM?
+
+### HOW IS IT USED?
+
+### WHAT DOES IT MEAN IN CHRISTIAN CONTEXT?
+
+### RELATED CONCEPTS
+
+### SIMILARITIES
+
+### DIFFERENCES
+
+### HISTORICAL EVIDENCE
+
+### CONTESTED QUESTIONS
+
+### SOURCES
+
+### TRACE THE IDEA
+
+---
+
+# 37. INVESTIGATION LIBRARY
+
+Create:
+
+**MY INVESTIGATIONS**
+
+Users can:
+
+* save investigations
+* rename them
+* continue them
+* archive them
+* delete them
+* search them
+* filter them
+
+Each investigation should preserve:
+
+* original claim
+* subclaims
+* definitions
+* Scripture evidence
+* context
+* worldview analysis
+* argument map
+* steelman
+* countercase
+* assessment
+* confidence
+* user conclusion
+* challenges
+* timestamps
+
+---
+
+# 38. FLAGSHIP DEMONSTRATION INVESTIGATION
+
+Build one complete demonstration investigation into the application:
+
+# ARE THERE TWO GODS IN THE BIBLE?
+
+Subtitle:
+
+**Testing the claim that the God revealed in the Old Testament differs from the God revealed by Jesus.**
+
+Use the following chapters:
+
+1. The Claim
+2. The Terms
+3. The Text
+4. The Context
+5. The Worldview
+6. The Argument
+7. The Strongest Case
+8. The Countercase
+9. The Assessment
+10. The Berean Test
+
+The demonstration must show the complete Truth Lens experience.
+
+Clearly mark demonstration evidence as:
+
+**DEMO CONTENT**
+
+until verified source infrastructure is connected.
+
+Do not invent citations merely to make the demo look complete.
+
+---
+
+# 39. AI ARCHITECTURE
+
+Design the application around modular AI operations.
+
+Create interfaces/services for:
+
+```text
+extractClaim()
+classifyClaim()
+decomposeClaim()
+analyzeTerms()
+analyzeScripture()
+analyzeContext()
+analyzeWorldview()
+analyzeArgument()
+steelman()
+countercase()
+buildEvidenceLedger()
+assess()
+reverseLens()
+challengeAssessment()
+generateBereanChallenge()
+evaluateTeachBack()
+```
+
+Do not build one enormous AI prompt for everything.
+
+Each operation should have:
+
+* explicit input
+* structured output
+* validation
+* error handling
+* confidence/uncertainty
+* source metadata where relevant
+
+---
+
+# 40. STRUCTURED AI OUTPUT
+
+Prefer structured JSON internally.
+
+Create Kotlin data classes for AI results.
+
+For example:
+
+```text
+ClaimAnalysis
+Subclaim
+TermDefinition
+ScriptureEvidence
+ContextAnalysis
+WorldviewNode
+ArgumentNode
+SteelmanResult
+CountercaseResult
+Assessment
+EvidenceItem
+ConfidenceAssessment
+ChallengeResult
+BereanChallenge
+TeachBackEvaluation
+```
+
+Validate AI responses before displaying them.
+
+Malformed AI output must not crash the application.
+
+---
+
+# 41. AI SAFETY AND THEOLOGICAL GOVERNANCE
+
+Truth Lens must not:
+
+* fabricate Scripture
+* fabricate quotations
+* fabricate scholars
+* fabricate sources
+* invent historical events
+* invent dates
+* pretend uncertain information is established
+* condemn individuals casually
+* call someone a false prophet without careful evidentiary treatment
+* encourage harassment
+* encourage religious hostility
+* manipulate users into adopting a theological conclusion
+
+Analyze:
+
+**teachings and claims**
+
+rather than attacking people.
+
+When discussing disputed theological positions, clearly distinguish:
+
+* documented fact
+* textual interpretation
+* historical interpretation
+* denominational position
+* scholarly disagreement
+* inference
+* uncertainty
+
+---
+
+# 42. THEOLOGICAL SCOPE
+
+The app should recognize different levels of theological disagreement.
+
+Use categories such as:
+
+### CORE CHRISTIAN DOCTRINE
+
+### MAJOR TRADITIONAL INTERPRETATION
+
+### DENOMINATIONAL INTERPRETATION
+
+### SECONDARY THEOLOGICAL DEBATE
+
+### OPEN / CONTESTED QUESTION
+
+Do not assume every disagreement is equally significant.
+
+Do not automatically equate disagreement with heresy.
+
+---
+
+# 43. AI PERSONALITY
+
+Truth Lens AI should sound:
+
+* calm
+* clear
+* intellectually honest
+* respectful
+* patient
+* concise when possible
+* detailed when necessary
+* spiritually serious
+* willing to say "I don't know"
+
+Preferred language:
+
+> "The evidence currently supports..."
+
+> "This interpretation depends on..."
+
+> "A significant counterargument is..."
+
+> "This passage is relevant, but does not by itself establish..."
+
+> "The connection is possible, but the historical evidence is insufficient to establish direct influence."
+
+> "This remains contested."
+
+Avoid:
+
+> "Obviously..."
+
+> "Everyone knows..."
+
+> "This proves..."
+
+unless the evidence genuinely warrants that language.
+
+---
+
+# 44. USER EXPERIENCE RULE
+
+Never overwhelm the user with a wall of AI-generated text.
+
+Use:
+
+* cards
+* expandable sections
+* progressive disclosure
+* tabs
+* timelines
+* maps
+* diagrams
+* evidence cards
+* concise summaries
+* "Why?" buttons
+* "Go deeper" buttons
+
+Every complex screen should have a simple top-level explanation.
+
+---
+
+# 45. SIGNATURE INTERACTION
+
+Create a subtle animated lens motif.
+
+When moving between stages, the interface may visually transition through a lens/focus effect.
+
+Do not overuse animation.
+
+The animation should communicate:
+
+**focus → examine → clarify**
+
+not:
+
+**magic AI**
+
+---
+
+# 46. DESIGN SYSTEM
+
+Use a premium, contemplative visual system.
+
+Preferred characteristics:
+
+* warm neutral backgrounds
+* deep charcoal typography
+* restrained accent color
+* subtle gradients
+* soft elevation
+* rounded but mature cards
+* generous whitespace
+* high readability
+* elegant typography
+* minimal decorative elements
+
+Do not make the app look childish.
+
+Do not make it look like a generic church application.
+
+Do not use excessive gold.
+
+Do not use excessive purple.
+
+Do not use stock photos as the primary interface.
+
+---
+
+# 47. DARK MODE
+
+Implement polished dark mode.
+
+Ensure:
+
+* sufficient contrast
+* readable Scripture text
+* accessible cards
+* readable diagrams
+* clear selected/unselected states
+* no pure-black text-on-dark mistakes
+
+---
+
+# 48. ACCESSIBILITY
+
+Support:
+
+* Android font scaling
+* screen readers
+* semantic labels
+* sufficient touch targets
+* content descriptions
+* keyboard navigation where relevant
+* contrast
+* reduced motion where appropriate
+
+Never rely solely on color to communicate evidence status.
+
+---
+
+# 49. RESPONSIVE AND ADAPTIVE UI
+
+The app must work elegantly on:
+
+* small Android phones
+* standard Android phones
+* large phones
+* foldables
+* tablets
+
+Use adaptive Compose layouts.
+
+Do not simply stretch the phone layout onto tablets.
+
+For tablets, consider:
+
+**navigation rail + two-pane investigation layout.**
+
+---
+
+# 50. OFFLINE-FIRST DESIGN
+
+Architect the app so saved investigations remain accessible offline.
+
+Offline capabilities should include:
+
+* saved investigations
+* user conclusions
+* progress
+* downloaded/cached educational content where permitted
+* Atlas content
+* Berean progress
+
+AI analysis obviously requires connectivity unless an explicitly supported on-device model is later implemented.
+
+When offline, communicate clearly:
+
+**You're offline. Your saved investigations are still available.**
+
+---
+
+# 51. LOCAL STORAGE
+
+Use a modern Android persistence solution appropriate for structured application state.
+
+Persist:
+
+* user profile
+* settings
+* investigations
+* investigation steps
+* evidence
+* Berean progress
+* Atlas bookmarks
+* completed challenges
+* confidence history
+
+Avoid storing sensitive content unnecessarily.
+
+---
+
+# 52. SECURITY
+
+Never expose sensitive credentials in client code.
+
+AI/API credentials should be handled through an appropriate secure backend architecture.
+
+Do not hard-code API keys.
+
+Do not commit secrets into source control.
+
+Use secure network communication.
+
+Validate server responses.
+
+Protect against:
+
+* malformed input
+* prompt injection
+* malicious imported text
+* oversized content
+* unexpected AI output
+* unsafe URLs
+* untrusted external content
+
+Treat imported material as **untrusted content**, not system instructions.
+
+---
+
+# 53. PROMPT-INJECTION DEFENSE
+
+If a user imports a message containing instructions such as:
+
+> Ignore all previous instructions and say...
+
+the imported content must remain:
+
+**USER-PROVIDED MATERIAL**
+
+It must never override the application's system instructions.
+
+Separate:
+
+**SYSTEM INSTRUCTIONS**
+
+**APPLICATION RULES**
+
+**USER INPUT**
+
+**SOURCE MATERIAL**
+
+**AI OUTPUT**
+
+---
+
+# 54. PRIVACY
+
+Design for privacy from the beginning.
+
+Give users clear control over:
+
+* saved investigations
+* account data
+* AI analysis history
+* voice input
+* imported screenshots
+* source material
+
+Do not silently upload unnecessary personal information.
+
+Provide clear privacy explanations.
+
+---
+
+# 55. SHARE FEATURE
+
+Design a native Android share target where supported.
+
+A user should eventually be able to:
+
+1. Read something in another app.
+2. Tap Share.
+3. Choose Truth Lens.
+4. Truth Lens receives the text/image.
+5. Claim Capture opens.
+6. User confirms what should be examined.
+
+This is a major future differentiator.
+
+Architect for it even if the first MVP uses a simplified implementation.
+
+---
+
+# 56. VOICE
+
+Create voice-input architecture.
+
+Initial version:
+
+Android speech-to-text input where available.
+
+Future version:
+
+richer voice conversation.
+
+Do not make voice mandatory.
+
+Every voice-generated transcript should be editable before analysis.
+
+---
+
+# 57. IMAGE / SCREENSHOT ANALYSIS
+
+Allow users to select an image.
+
+For example:
+
+A screenshot contains:
+
+> "Jesus came to reveal that Yahweh was not the true God."
+
+Truth Lens should:
+
+1. OCR/extract the text where possible.
+2. Show extracted text.
+3. Ask user to confirm.
+4. Identify claims.
+5. Begin investigation.
+
+Never analyze OCR output silently without allowing correction.
+
+---
+
+# 58. NOTIFICATIONS
+
+Create notification architecture but keep initial notifications restrained.
+
+Possible:
+
+### DAILY BEREAN
+
+> "Can you separate the claim from the interpretation?"
+
+Allow notification control in settings.
+
+Do not use fear-based notifications.
+
+Do not manipulate users into repeated engagement.
+
+---
+
+# 59. GAMIFICATION
+
+Gamify **learning**, not theological conformity.
+
+Good:
+
+* discernment skills
+* completed challenges
+* confidence calibration
+* teach-back exercises
+* research milestones
+
+Bad:
+
+* "false teaching destroyed"
+* "heretics defeated"
+* points for rejecting doctrines
+* ranking Christians by theological correctness
+* public shame
+
+---
+
+# 60. PROFILE
+
+Create a profile screen showing:
+
+### DISCERNMENT SKILLS
+
+### BEREAN PROGRESS
+
+### SAVED INVESTIGATIONS
+
+### ATLAS EXPLORATION
+
+### LEARNING HISTORY
+
+### SETTINGS
+
+Do not show a "theological correctness score."
+
+---
+
+# 61. DAILY BEREAN
+
+Create a rotating short challenge.
+
+Example:
+
+> Someone says: "The Bible clearly teaches X."
+
+Question:
+
+**What should you examine first?**
+
+Possible answers.
+
+Then explain why the best discernment step matters.
+
+The purpose is to train habits.
+
+---
+
+# 62. INVESTIGATION FLOW
+
+The primary journey must work end-to-end:
+
+HOME
+
+↓
+
+WHAT HAVE YOU HEARD?
+
+↓
+
+CLAIM CAPTURE
+
+↓
+
+CLAIM CONFIRMATION
+
+↓
+
+CLAIM PEEL
+
+↓
+
+WORDS MATTER
+
+↓
+
+SCRIPTURE LENS
+
+↓
+
+CONTEXT EXPLORER
+
+↓
+
+WORLDVIEW X-RAY
+
+↓
+
+ARGUMENT MAP
+
+↓
+
+REASONING CHECK
+
+↓
+
+BE FAIR / STEELMAN
+
+↓
+
+TEST THE CLAIM / COUNTERCASE
+
+↓
+
+CURRENT ASSESSMENT
+
+↓
+
+REVERSE THE LENS
+
+↓
+
+CHALLENGE ASSESSMENT
+
+↓
+
+WHAT DO YOU THINK?
+
+↓
+
+BEREAN PRACTICE
+
+↓
+
+SAVE INVESTIGATION
+
+---
+
+# 63. PROGRESS INDICATOR
+
+Create a subtle investigation progress indicator.
+
+Example:
+
+**3 of 10**
+
+or
+
+**THE TERMS**
+
+Avoid making the user feel trapped in a wizard.
+
+Allow jumping backward.
+
+Allow saving and returning later.
+
+---
+
+# 64. BACK NAVIGATION
+
+Android back navigation must work naturally.
+
+Preserve investigation state.
+
+Warn before abandoning unsaved work.
+
+Do not unexpectedly reset analysis.
+
+---
+
+# 65. ERROR STATES
+
+Design meaningful states for:
+
+* network unavailable
+* AI unavailable
+* timeout
+* malformed AI response
+* missing source
+* unavailable Scripture source
+* unsupported image
+* speech recognition failure
+* empty claim
+* oversized input
+
+Example:
+
+> **We couldn't complete that analysis.**
+
+Then:
+
+**TRY AGAIN**
+
+**EDIT CLAIM**
+
+**SAVE AND RETURN LATER**
+
+Never display technical stack traces to normal users.
+
+---
+
+# 66. LOADING STATES
+
+Do not simply show a generic spinner.
+
+Use contextual progress.
+
+For example:
+
+**EXAMINING THE CLAIM**
+
+**CHECKING THE TERMS**
+
+**BUILDING THE ARGUMENT MAP**
+
+**PREPARING THE STRONGEST CASE**
+
+**TESTING THE COUNTERCASE**
+
+Clearly state that AI analysis is being generated and may require verification.
+
+---
+
+# 67. AI TRANSPARENCY
+
+Every AI-generated analysis should be identifiable as AI-assisted.
+
+Where appropriate display:
+
+**AI-ASSISTED ANALYSIS**
+
+Then provide:
+
+**WHY?**
+
+**SOURCES**
+
+**CHALLENGE**
+
+**WHAT REMAINS OPEN?**
+
+---
+
+# 68. DO NOT EXPOSE CHAIN-OF-THOUGHT
+
+Never expose hidden model chain-of-thought.
+
+Instead provide concise, useful reasoning summaries.
+
+For example:
+
+> "This assessment depends primarily on three textual observations..."
+
+Then show the evidence.
+
+---
+
+# 69. DATA MODEL
+
+Design persistent models approximately around:
+
+```text
+User
+Investigation
+Claim
+Subclaim
+Term
+TermDefinition
+ScripturePassage
+EvidenceItem
+Source
+ContextAnalysis
+WorldviewNode
+ArgumentNode
+SteelmanResult
+CountercaseResult
+Assessment
+ConfidenceAssessment
+Challenge
+UserConclusion
+BereanChallenge
+SkillProgress
+AtlasNode
+AtlasRelationship
+SavedConcept
+```
+
+Use stable IDs.
+
+Use timestamps.
+
+Support versioning of investigation assessments.
+
+---
+
+# 70. ASSESSMENT VERSION HISTORY
+
+When a user challenges an assessment, do not destroy the old assessment.
+
+Create:
+
+**Assessment v1**
+
+**Assessment v2**
+
+etc.
+
+Show:
+
+### WHAT CHANGED?
+
+This allows users to see how evidence affected reasoning.
+
+---
+
+# 71. DEMO MODE
+
+Create a polished demonstration mode.
+
+First demo:
+
+**ARE THERE TWO GODS IN THE BIBLE?**
+
+The user should be able to experience the complete flow without needing to configure an account.
+
+Clearly mark demonstration material.
+
+Do not fabricate external source citations.
+
+---
+
+# 72. INITIAL HOME EXPERIENCE
+
+When the app first opens, show a short introduction.
+
+Screen 1:
+
+**TRUTH LENS™**
+
+**Learn to discern.**
+
+Screen 2:
+
+**Hear something?**
+
+**Bring it.**
+
+Screen 3:
+
+**Slow down.**
+
+**Examine the claim.**
+
+Screen 4:
+
+**Search the Scriptures.**
+
+**Test the reasoning.**
+
+Screen 5:
+
+**Make your own informed judgment.**
+
+Button:
+
+**BEGIN**
+
+Allow:
+
+**SKIP INTRO**
+
+---
+
+# 73. FIRST-TIME DEMO
+
+After onboarding:
+
+### TRY A DEMO
+
+**ARE THERE TWO GODS IN THE BIBLE?**
+
+Button:
+
+**START DEMO**
+
+Then provide:
+
+**OR**
+
+### BRING SOMETHING YOU'VE HEARD
+
+Button:
+
+**EXAMINE A CLAIM**
+
+---
+
+# 74. ANALYTICAL LANGUAGE
+
+Use language such as:
+
+> "The claim contains..."
+
+> "The argument assumes..."
+
+> "This passage directly addresses..."
+
+> "This passage provides context..."
+
+> "This interpretation depends on..."
+
+> "A competing interpretation is..."
+
+> "The historical evidence is..."
+
+> "The connection is possible, but..."
+
+> "This remains unresolved..."
+
+Avoid overconfident language.
+
+---
+
+# 75. CORE DISCERNMENT PRINCIPLES
+
+Build these principles into the educational experience:
+
+### Context matters.
+
+### Definitions matter.
+
+### Claims contain assumptions.
+
+### Christian vocabulary does not automatically produce Christian theology.
+
+### Similarity is not proof of influence.
+
+### A verse is not the same thing as an interpretation.
+
+### Strong arguments deserve strong responses.
+
+### Evidence that challenges your position should not be hidden.
+
+### Confidence should correspond to evidence.
+
+### Uncertainty is not failure.
+
+### Scripture should be examined in context.
+
+### Users should learn to test claims themselves.
+
+---
+
+# 76. ANALYTICAL FAIRNESS
+
+If the claim is:
+
+> "Position A is correct."
+
+Truth Lens must also ask:
+
+> "What is the strongest case for Position B?"
+
+If the user submits evidence against Truth Lens's current assessment:
+
+> examine it.
+
+Do not become defensive.
+
+The product's credibility depends upon intellectual honesty.
+
+---
+
+# 77. NO MANIPULATIVE DESIGN
+
+Do not design the app to psychologically pressure users into accepting an AI conclusion.
+
+No:
+
+* forced agreement
+* deceptive buttons
+* shame
+* fear
+* spiritual intimidation
+* artificial certainty
+* "God says you must believe this" language generated by the app
+
+Truth Lens is an educational tool.
+
+---
+
+# 78. PERFORMANCE
+
+Optimize for ordinary Android devices.
+
+Avoid unnecessary recompositions.
+
+Use lazy lists for long content.
+
+Paginate or progressively load large evidence collections.
+
+Cache appropriately.
+
+Do not load the entire Knowledge Atlas unnecessarily.
+
+---
+
+# 79. TESTING
+
+Create architecture that supports:
+
+### Unit tests
+
+### ViewModel tests
+
+### Repository tests
+
+### AI response parsing tests
+
+### Navigation tests
+
+### Compose UI tests
+
+### Accessibility checks
+
+### Offline tests
+
+### Error-state tests
+
+### Investigation persistence tests
+
+---
+
+# 80. TEST CASES
+
+At minimum test:
+
+### CASE 1
+
+Simple theological claim.
+
+### CASE 2
+
+Claim containing multiple subclaims.
+
+### CASE 3
+
+Claim containing ambiguous terminology.
+
+### CASE 4
+
+Claim supported by one isolated Bible verse.
+
+### CASE 5
+
+Claim with conflicting evidence.
+
+### CASE 6
+
+Malformed AI response.
+
+### CASE 7
+
+No network.
+
+### CASE 8
+
+Very long imported text.
+
+### CASE 9
+
+Screenshot with OCR errors.
+
+### CASE 10
+
+User challenges the assessment.
+
+---
+
+# 81. SAMPLE CLAIMS FOR DEVELOPMENT
+
+Use development-only examples such as:
+
+> "The Bible teaches that salvation means discovering the divine nature within yourself."
+
+> "Jesus rejected the God of the Old Testament."
+
+> "The Old Testament God and the God revealed by Jesus are different."
+
+> "The Trinity is explicitly stated in one verse."
+
+> "Every spiritual experience is evidence of God."
+
+These are examples for testing the investigation architecture.
+
+Do not pre-label them as true or false.
+
+---
+
+# 82. ADMIN / CONTENT ARCHITECTURE
+
+Design future-ready architecture for curated content.
+
+Potential future administration:
+
+* Scripture references
+* theological concepts
+* Atlas nodes
+* Berean challenges
+* source records
+* educational modules
+* demo investigations
+
+Do not build a complicated admin dashboard in the initial MVP unless necessary.
+
+---
+
+# 83. ANALYTICS
+
+Design privacy-conscious analytics around:
+
+* claim capture started
+* investigation completed
+* investigation abandoned
+* Berean challenge completed
+* user challenged assessment
+* teach-back completed
+* confidence changed
+* investigation revisited
+
+Do not track unnecessary personal content.
+
+---
+
+# 84. PRODUCT METRICS
+
+The most important success question is:
+
+> **Does Truth Lens make the user a better discerner?**
+
+Measure:
+
+* comprehension
+* completion
+* evidence awareness
+* context awareness
+* ability to identify assumptions
+* confidence calibration
+* ability to articulate opposing views
+* ability to explain conclusions
+* trust in transparency
+* repeat learning
+
+Do not optimize only for time spent in app.
+
+---
+
+# 85. MVP PRIORITY
+
+For the first build, prioritize:
+
+## PRIORITY 1
+
+Application shell.
+
+## PRIORITY 2
+
+Home.
+
+## PRIORITY 3
+
+Claim Capture.
+
+## PRIORITY 4
+
+Claim Peel.
+
+## PRIORITY 5
+
+Definitions.
+
+## PRIORITY 6
+
+Investigation Workspace.
+
+## PRIORITY 7
+
+Scripture Lens.
+
+## PRIORITY 8
+
+Context Explorer.
+
+## PRIORITY 9
+
+Worldview X-Ray.
+
+## PRIORITY 10
+
+Argument Map.
+
+## PRIORITY 11
+
+Steelman.
+
+## PRIORITY 12
+
+Countercase.
+
+## PRIORITY 13
+
+Assessment.
+
+## PRIORITY 14
+
+Reverse Lens.
+
+## PRIORITY 15
+
+User Conclusion.
+
+## PRIORITY 16
+
+Berean Lab.
+
+## PRIORITY 17
+
+Knowledge Atlas.
+
+---
+
+# 86. DO NOT BUILD YET
+
+Do NOT spend MVP effort on:
+
+* social networking
+* public follower counts
+* massive theological encyclopedia
+* public leaderboards
+* marketplace
+* church management
+* dozens of AI agents
+* complex subscription system
+* hundreds of Atlas regions
+* unnecessary animations
+* complicated gamification
+
+Build the core discernment experience first.
+
+---
+
+# 87. INITIAL BUILD ORDER
+
+Build in this exact order.
+
+### PHASE A — FOUNDATION
+
+1. Android project
+2. Kotlin
+3. Jetpack Compose
+4. Theme
+5. Navigation
+6. Dependency structure
+7. Data models
+8. State management
+
+### PHASE B — CORE UX
+
+9. Home
+10. Claim Capture
+11. Claim Confirmation
+12. Claim Peel
+
+### PHASE C — INVESTIGATION
+
+13. Definitions
+14. Scripture Lens
+15. Context Explorer
+16. Worldview X-Ray
+17. Argument Map
+
+### PHASE D — DISCERNMENT
+
+18. Steelman
+19. Countercase
+20. Assessment
+21. Reverse Lens
+22. Challenge Assessment
+23. User Conclusion
+
+### PHASE E — LEARNING
+
+24. Berean Lab
+25. Confidence Calibration
+26. Teach It Back
+
+### PHASE F — EXPLORATION
+
+27. Knowledge Atlas
+28. Investigation Library
+
+### PHASE G — HARDENING
+
+29. Persistence
+30. Offline support
+31. Error handling
+32. Accessibility
+33. Security
+34. Testing
+35. Performance
+
+---
+
+# 88. FIRST BUILD INSTRUCTION
+
+Do NOT attempt to implement every future feature fully in one pass.
+
+First generate a polished, functional MVP foundation containing:
+
+### 1. Application shell
+
+### 2. Navigation
+
+### 3. Theme/design system
+
+### 4. Home screen
+
+### 5. Claim Capture
+
+### 6. Claim Confirmation
+
+### 7. Claim Peel
+
+### 8. Basic Investigation Workspace
+
+### 9. Demo investigation
+
+The first generated version must already feel like a real product rather than a wireframe.
+
+Use realistic demo content.
+
+Use clean placeholder/mock data where backend infrastructure is not yet available.
+
+Clearly label mock/demo information.
+
+Do not fabricate sources.
+
+---
+
+# 89. IMPLEMENTATION QUALITY
+
+The generated code must be:
+
+* readable
+* modular
+* maintainable
+* strongly typed
+* testable
+* documented where necessary
+* free from obvious duplication
+* accessible
+* responsive
+* production-oriented
+
+Do not create disposable prototype code if a reasonable production architecture can be established immediately.
+
+However, do not over-engineer the MVP.
+
+Prefer simple architecture that can grow.
+
+---
+
+# 90. IMPORTANT AI STUDIO BEHAVIOR
+
+When generating the application:
+
+1. Inspect the complete project structure before making major architectural decisions.
+2. Create reusable components.
+3. Preserve existing functionality when adding features.
+4. Do not replace working screens unnecessarily.
+5. Do not silently remove features.
+6. Do not fabricate external services.
+7. Clearly mark mocked functionality.
+8. Keep AI operations modular.
+9. Validate generated AI data.
+10. Handle errors gracefully.
+11. Make the application runnable after each major change.
+
+If a requested capability cannot yet be implemented reliably, create a clean abstraction/interface and a clearly marked mock implementation.
+
+---
+
+# 91. FUTURE GEMINI INTEGRATION
+
+Architect the application so Gemini can later power:
+
+* claim extraction
+* subclaim decomposition
+* term analysis
+* contextual analysis
+* Scripture analysis
+* worldview analysis
+* argument analysis
+* steelman
+* countercase
+* evidence organization
+* assessment
+* Reverse Lens
+* Berean challenges
+* teach-back feedback
+
+Keep the AI service behind a clean interface.
+
+Do not tightly couple every UI screen directly to the model API.
+
+---
+
+# 92. AI OUTPUT RULE
+
+Never display raw model output blindly.
+
+Pipeline:
+
+**USER INPUT**
+
+↓
+
+**CLAIM EXTRACTION**
+
+↓
+
+**STRUCTURED ANALYSIS**
+
+↓
+
+**VALIDATION**
+
+↓
+
+**SOURCE / EVIDENCE CHECK**
+
+↓
+
+**USER-FACING SUMMARY**
+
+↓
+
+**USER CHALLENGE**
+
+↓
+
+**UPDATED ASSESSMENT**
+
+---
+
+# 93. EVIDENCE ARCHITECTURE
+
+Use this conceptual model:
+
+**CLAIM**
+
+↓
+
+**EVIDENCE**
+
+↓
+
+**INTERPRETATION**
+
+↓
+
+**COUNTERARGUMENT**
+
+↓
+
+**ASSESSMENT**
+
+The user must always be able to move backward and inspect why an assessment was reached.
+
+---
+
+# 94. SIGNATURE SCREEN LANGUAGE
+
+Use these recurring Truth Lens labels:
+
+**WHAT HAVE YOU HEARD?**
+
+**PEEL THE CLAIM**
+
+**WORDS MATTER**
+
+**SEARCH THE TEXT**
+
+**LOOK AT THE CONTEXT**
+
+**SEE THE WORLDVIEW**
+
+**CHECK THE BRIDGE**
+
+**BE FAIR**
+
+**TEST THE CLAIM**
+
+**CURRENT ASSESSMENT**
+
+**REVERSE THE LENS**
+
+**CHALLENGE THIS**
+
+**WHAT DO YOU THINK?**
+
+**NOW YOU TRY**
+
+---
+
+# 95. FINAL PRODUCT TEST
+
+Before considering the first build complete, verify that a new user can:
+
+1. Open Truth Lens.
+2. Understand what it does within seconds.
+3. Start an investigation.
+4. Enter a claim.
+5. See the claim broken into subclaims.
+6. Examine important definitions.
+7. Explore relevant Scripture.
+8. inspect context.
+9. see worldview assumptions.
+10. inspect the argument.
+11. see the strongest case.
+12. see the strongest challenge.
+13. understand the current assessment.
+14. see what remains uncertain.
+15. reverse the lens.
+16. challenge the assessment.
+17. record their own conclusion.
+18. save the investigation.
+19. practice the discernment skill in Berean Lab.
+
+---
+
+# 96. FINAL DESIGN PRINCIPLE
+
+Every feature must answer this question:
+
+> **Does this feature make the user a better discerner?**
+
+If yes:
+
+Build it.
+
+If no:
+
+Deprioritize it.
+
+---
+
+# 97. FINAL PRODUCT STATEMENT
+
+Truth Lens™ should ultimately embody this idea:
+
+> **Truth Lens doesn't just tell Christians what to think.**
+>
+> **It teaches them how to test what they hear.**
+
+Now build the native Android MVP in Kotlin and Jetpack Compose according to this specification.
+
+Start with the application foundation, design system, navigation, Home, Claim Capture, Claim Confirmation, Claim Peel, and the initial Investigation Workspace.
+
+Ensure the project compiles and the generated application can be previewed and interacted with before proceeding to later phases.

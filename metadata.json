@@ -1,0 +1,6 @@
+{
+  "name": "Truth Lens",
+  "description": "Christian discernment-learning platform to examine claims, Scripture, context, worldviews, and arguments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
